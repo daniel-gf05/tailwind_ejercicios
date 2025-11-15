@@ -21,25 +21,25 @@ const Eje011 = () => {
       <p>Pista: https://tailwindcss.com/docs/skew</p>
 
       <div className="">
-        <div className="">
+        <div className="hover:scale-50">
           uno
         </div>
-        <div className="">
+        <div className="hover:scale-200">
           dos
         </div>
-        <div className="">
+        <div className="hover:rotate-45">
           tres
         </div>
-        <div className="">
+        <div className="hover:rotate-45">
           cuatro
         </div>
-        <div className="">
+        <div className="hover:-translate-y-3">
           cinco
         </div>
-        <div className="">
+        <div className="hover:skew-12">
           seis
         </div>
-        <div className="">
+        <div className="hover:opacity-50">
           siete
         </div>
       </div>

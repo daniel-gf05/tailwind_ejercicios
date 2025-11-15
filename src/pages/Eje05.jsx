@@ -20,7 +20,7 @@ const Eje05 = () => {
       </div>
       <div>
         <div className="">Titulo</div>
-        <div className="">
+        <div className="sm:text-xl md:text-3xl lg:text-6xl flex flex-col md:flex-row">
           <div>Descripción1</div>
           <div>Descripción2</div>
           <div>Descripción3</div>

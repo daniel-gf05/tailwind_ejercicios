@@ -14,7 +14,7 @@ const Eje012 = () => {
       <p>Pista: https://tailwindcss.com/docs/background-blend-mode</p>
 
       {/* <div className=' bg-red-300 w-60 h-60 bg-cover bg-[url("/src/assets/fondo1.jpg")]'> */}
-      <div className=' bg-red-300 w-60 h-60'>
+      <div className='flex justify-center items-center bg-red-300 bg-[url(/src/assets/fondo1.jpg)] bg-blend-overlay w-60 h-60 text-3xl '>
         CEBEM
       </div>
     </div>

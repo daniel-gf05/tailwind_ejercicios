@@ -1,4 +1,4 @@
-import Card from '../components/card'
+// import Card from '../components/Card'
 
 const Eje09 = () => {
   return (
@@ -19,7 +19,7 @@ const Eje09 = () => {
         <p>Pista: https://tailwindcss.com/docs/gradient-color-stops</p>
       </div>
       <div>
-        <button className="text-white p-4">Purple to Blue</button>
+        <button className="text-white p-4 rounded-md bg-linear-to-r from-purple-500 to-blue-500">Purple to Blue</button>
       </div>
     </div>
   )

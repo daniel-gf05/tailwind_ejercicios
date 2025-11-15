@@ -19,7 +19,7 @@ const Eje04 = () => {
         <p>Pista: https://tailwindcss.com/docs/box-shadow-color</p>
         <p>Pista: https://tailwindcss.com/docs/border-radius</p>
       </div>
-      <div className='w-1/3'>
+      <div className='w-1/3 bg-cyan-400 text-black p-1 shadow-2xl shadow-cyan-400 p-1 rounded-lg'>
         <Card/>
       </div>
     </div>

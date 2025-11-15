@@ -17,7 +17,7 @@ const Eje013 = () => {
       <p>Pista: https://tailwindcss.com/docs/hover-focus-and-other-states#placeholder-text</p>
 
       <div className="m-4"  >
-        <input type="text" className="text-blue-200" placeholder="escribe algo aquí"/>
+        <input type="text" className="text-blue-200 bg-linear-to-l from-indigo-500 rounded-lg p-0.5 ring-2 placeholder:text-green-500 opacity-50" placeholder="escribe algo aquí"/>
       </div>
     </div>
   )
